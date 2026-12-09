@@ -33,6 +33,35 @@
   },
   "projects": [
     {
+      "title": "In the Same Boat",
+      "group": "Game Jam",
+      "category": "Game",
+      "year": "2026",
+      "role": "3D Modeler",
+      "tagline": "",
+      "thumbnail": "https://raw.githubusercontent.com/ToroTarou/website-portofolio/main/images/1796808996405-Screenshot_2026-12-09_163615.png",
+      "thumbRatio": "630 / 500",
+      "videoUrl": "",
+      "meta": {
+        "Peran": "3D Artist",
+        "Ukuran Tim": "5",
+        "Engine / Tools": "Blender",
+        "Durasi": "3 Minggu"
+      },
+      "links": [
+        {
+          "label": "Mainkan di Itch.io",
+          "url": "https://mr-mazoken.itch.io/in-the-same-boat"
+        }
+      ],
+      "overview": "",
+      "contributions": [
+        "Membuat model karakter berbentuk kapsul",
+        "Membuat texture karakter"
+      ],
+      "gallery": []
+    },
+    {
       "title": "Warung Bu Inah",
       "group": "Personal",
       "category": "Game",
