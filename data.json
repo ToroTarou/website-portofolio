@@ -33,6 +33,38 @@
   },
   "projects": [
     {
+      "title": "Walk Cycle Gorilla",
+      "group": "Personal",
+      "category": "Animasi",
+      "year": "2026",
+      "role": "",
+      "tagline": "",
+      "thumbnail": "https://raw.githubusercontent.com/ToroTarou/website-portofolio/main/images/1797338598431-Gorilla_3_per_4.gif",
+      "thumbRatio": "",
+      "videoUrl": "",
+      "meta": {
+        "Peran": "",
+        "Ukuran Tim": "1",
+        "Engine / Tools": "Blender",
+        "Durasi": "1 Minggu"
+      },
+      "links": [],
+      "overview": "",
+      "contributions": [],
+      "gallery": [
+        {
+          "img": "https://raw.githubusercontent.com/ToroTarou/website-portofolio/main/images/1797338575150-Gorilla_3_per_4.gif",
+          "caption": "",
+          "detail": ""
+        },
+        {
+          "img": "https://raw.githubusercontent.com/ToroTarou/website-portofolio/main/images/1797338582603-Gorilla_side.gif",
+          "caption": "",
+          "detail": ""
+        }
+      ]
+    },
+    {
       "title": "In the Same Boat",
       "group": "Game Jam",
       "category": "Game",
